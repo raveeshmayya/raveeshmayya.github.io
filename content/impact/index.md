@@ -8,6 +8,8 @@ summary: "Media coverage, ventures, and industry collaborations of Raveesh Mayya
 
 ## Media Coverage
 
+- The Wall Street Journal, <a href="https://www.wsj.com/lifestyle/careers/work-social-media-posts-scam-risks-94f4c0c3" target="_blank" rel="noopener">"Your Innocent Online Posts About Work Could Become Fodder for Scams"</a> (interviewed) &middot; November 27, 2026
+- BankInfoSecurity (ISMG), <a href="https://www.bankinfosecurity.com/nvidia-reinstates-jensen-huang-as-ceo-stock-skyrockets-31-a-33490" target="_blank" rel="noopener">"Nvidia Reinstates Jensen Huang as CEO, Stock Skyrockets 31%&rdquo;</a> (interviewed) &middot; November 23, 2026
 - EFE, <a href="https://efe.com/ciencia-y-tecnologia/2026-11-21/artex-ciberataques-inteligencia-artificial-ia-alarma-fbi/" target="_blank" rel="noopener">"What Do We Know About ARTEX, the AI Tool That Automates Cyberattacks and Leaves No Room to React?&rdquo;</a> (interviewed; article in Spanish; also covered by <a href="https://www.infobae.com/america/agencias/2026/11/20/artex-la-herramienta-de-ia-que-automatiza-los-ciberataques-y-deja-sin-margen-de-reaccion/" target="_blank" rel="noopener">Infobae</a> and <a href="https://www.swissinfo.ch/spa/artex%2C-la-herramienta-de-ia-que-automatiza-los-ciberataques-y-deja-sin-margen-de-reacci%C3%B3n/92413881" target="_blank" rel="noopener">SWI swissinfo.ch</a>) &middot; November 21, 2026
 - Forbes Perú, <a href="https://forbes.pe/tecnologia/2026-11-13/caida-de-microsoft-el-riesgo-de-la-integracion-masiva-de-servicios/" target="_blank" rel="noopener">"Microsoft Crash: The Risk of Mass Service Integration"</a> (interviewed by EFE; article in Spanish; also covered by <a href="https://www.cnnchile.com/bits/caida-de-microsoft-expone-el-riesgo-de-fallos-en-cadena-por-la-integracion-de-servicios-digitales/" target="_blank" rel="noopener">CNN Chile</a> and <a href="https://www.swissinfo.ch/spa/ca%C3%ADda-de-microsoft-expone-el-riesgo-de-fallos-en-cascada-por-la-integraci%C3%B3n-de-servicios/92378847" target="_blank" rel="noopener">SWI swissinfo.ch</a>) &middot; November 13, 2026
 - Platform Leaders, <a href="https://platformleaders.com/insights/the-2026-platform-leaders-academic-prize-meet-the-three-finalists/" target="_blank" rel="noopener">"The 2026 Platform Leaders Academic Prize: Meet the Three Finalists"</a> (features the Grubhub research) &middot; June 17, 2026
@@ -137,7 +139,7 @@ Founding co-organizer, co-founded with Gal Oestreicher-Singer (Vice Provost, Tel
 
 **<a href="https://ispoc-series.github.io/" target="_blank" rel="noopener">ISPOC Series</a>**
 
-Founding organizer. Started in 2020, ISPOC is an online series that brings together IS Ph.D. students to hone their job market skills and share their job market experience.
+Founding organizer, currently a faculty advisor to the student organizers. Started in 2020, ISPOC is an online series that brings together IS Ph.D. students to hone their job market skills and share their job market experience.
 
 </div>
 <img src="/images/ispoc-series-screenshot.png" alt="ISPOC series logo" class="book-cover venture-shot">
